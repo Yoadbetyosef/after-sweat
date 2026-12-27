@@ -27,3 +27,18 @@ body.dk-c.docked .dock-word{mix-blend-mode:difference}
  body.dk-b .dock{--dk-size:17px;top:10px;height:46px;padding:0 20px;width:calc(100% - 20px)}
 }
 @media(prefers-reduced-motion:reduce){.dock-word{will-change:auto}}
+
+/* ---------- computers (28 Dec 2026): the top line keeps exactly the hero's positions — the tagline on the left, the four links on the right — and the name settles between them. Phones keep the earlier arrangement. ---------- */
+.dk-tag,.dk-d{display:none}
+@media(min-width:801px){
+ .dock-js body.dk-a .hz-head{visibility:hidden}
+ .dock-js body.dk-a .dock{height:auto;padding:30px var(--gutter) 14px;align-items:end;line-height:1.5;pointer-events:auto}
+ body.dk-a .dk-l{display:none}
+ body.dk-a .dk-tag{display:block}
+ body.dk-a .dk-d{display:inline}
+ body.dk-a .dock nav{opacity:1}
+ body.dk-a .dk-slot{margin-bottom:4px}
+ body.dk-a .dock nav button{padding:0 0 2px;margin:0;border:0;border-bottom:1px solid currentColor;background:none;line-height:inherit}
+ .dk-tag .sq{display:inline-block;width:7px;height:7px;background:#fff;margin-left:8px;animation:hz-breathe 2.4s ease-in-out infinite;transform-origin:center}
+}
+@media(min-width:801px) and (prefers-reduced-motion:reduce){.dk-tag .sq{animation:none}}

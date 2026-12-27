@@ -64,3 +64,9 @@ Source commit: a867123904ebe7ad46c636176db9d9cafe56585c.
 
 ## Home page shortened (27 Dec 2026)
 - The five sections that followed section 3 were taken off the home page and saved in `archive/home-lower-sections.html`. The home page is now: hero, RESET. section, section 3, ending. A bag section and reviews are planned next.
+
+## Inside photos replaced (27 Dec 2026)
+- `assets/silver-inside.webp`, `midnight-inside.webp`, `rose-inside.webp` now show the new inside shots with the RESET. patch in its mesh sleeve (cut out of their background). The previous ones are in `archive/assets/*-inside-v1.webp`.
+
+## Top line on computers (28 Dec 2026)
+- On computers the menu bar keeps the hero's exact positions (tagline left, Shop / Technology / Refills / Bag right) at every scroll position; the big name shrinks into the middle of it and the black background fades in. The rule block is at the end of `dock.css`; removing it restores the earlier bar (name in the middle, two links each side).
