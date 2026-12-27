@@ -26,7 +26,9 @@ body.bw .hz-film{filter:grayscale(1) contrast(1.08)}
 .hz-cta{flex:none;border-left:1px solid #fff;padding:14px 0 6px 30px;display:flex;align-items:center}
 .hz-cta a{display:inline-flex;align-items:center;gap:12px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;border:1px solid #fff;border-radius:999px;padding:17px 28px;transition:background .2s,color .2s;white-space:nowrap}
 .hz-cta a:after{content:"";width:10px;height:10px;border-radius:50%;background:currentColor}
-.hz-cta a:hover{background:#fff;color:#0a0a0a}
+/* white CTA (was transparent with a white outline until 27 Dec 2026) */
+.hz-cta a{background:#fff;color:#0a0a0a}
+.hz-cta a:hover{background:#0000;color:#fff}
 .hz-plus{position:absolute;z-index:3;bottom:64px;font-family:var(--mono);font-size:22px;line-height:1}
 .hz-plus.l{left:var(--gutter)}.hz-plus.r{right:var(--gutter)}
 @media(max-width:800px){

@@ -1,0 +1,133 @@
+/* ===== Home, section 2: explainer film with the RESET. pack on it, the three materials on white tiles, and one buy bar. Markup uses .s2.s2-a (the layout chosen 27 Dec 2026; .s2-b / .s2-c are the two other tried layouts). ===== */
+@font-face{font-family:"Mrs Saint Delafield";src:url("/assets/MrsSaintDelafield_400.woff2") format("woff2");font-weight:400;font-display:swap}
+/* standalone bits so the section also works outside the RESET. page */
+@keyframes rs-bob{0%,100%{transform:translateY(0) rotate(-1.2deg)}50%{transform:translateY(-2.2vh) rotate(1.2deg)}}
+.s2{--os:"Oswald",var(--display);display:none;position:relative;background:#0a0a0a;color:#f7f7f5;padding:0 var(--gutter) 56px;--ln:#ffffff38}
+body[data-s2="a"] .s2-a,body[data-s2="b"] .s2-b,body[data-s2="c"] .s2-c{display:block}
+.s2 .m,.s2-top,.s2 figcaption,.s2-ico span,.s2-buy{font-family:var(--mono);font-size:12px;letter-spacing:.075em;text-transform:uppercase;line-height:1.5}
+.s2-top{display:flex;justify-content:space-between;gap:20px;padding:22px 0;border-bottom:1px solid var(--ln)}
+.s2 .sq{display:inline-block;width:7px;height:7px;background:#fff;margin-left:9px;animation:hz-breathe 2.4s ease-in-out infinite}
+@keyframes hz-breathe{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.45);opacity:.35}}
+.s2 h2{font-family:var(--os);font-weight:700;text-transform:uppercase;letter-spacing:-.012em;line-height:.9;margin:0;font-size:clamp(2.6rem,4.4vw,5rem)}
+.s2 h2 i{font-family:"Mrs Saint Delafield",cursive;font-style:normal;font-weight:400;text-transform:none;font-size:1.9em;line-height:.4;letter-spacing:0;margin-left:.08em;position:relative;top:.1em}
+.s2 .plus{position:absolute;font-family:var(--mono);font-size:20px;line-height:1;color:#fff}
+/* what's inside: icons */
+.s2-ico{list-style:none;margin:0;padding:0}
+.s2-ico li{display:flex;align-items:center;gap:16px;padding:15px 0;border-bottom:1px solid var(--ln)}
+.s2-ico svg{flex:none;width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round}
+.s2-ico b{display:block;font-weight:400;color:#fff}
+.s2-ico span{color:#a9a9a9;font-size:11px}
+/* floating pack */
+.s2-pack{position:relative;aspect-ratio:780/1115;animation:rs-bob 6.5s ease-in-out infinite}
+.s2-pack img{display:block;width:100%;height:100%;filter:drop-shadow(0 40px 46px #000c) drop-shadow(0 0 70px #9fb8ff26)}
+.s2-pack:after{content:"";position:absolute;inset:0;pointer-events:none;-webkit-mask:url("/assets/reset-pouch.webp") center/100% 100% no-repeat;mask:url("/assets/reset-pouch.webp") center/100% 100% no-repeat;background:linear-gradient(112deg,#0000 20%,#ff4fd8aa 35%,#5fd0ffbb 47%,#fff7a0aa 57%,#7dffb099 67%,#0000 82%);background-size:260% 260%;mix-blend-mode:overlay;animation:s2-sheen 7s ease-in-out infinite alternate}
+@keyframes s2-sheen{from{background-position:100% 30%}to{background-position:0% 70%}}
+/* explainer film */
+.s2-film{margin:0;border:1px solid var(--ln);background:#000}
+.s2-film div{position:relative;aspect-ratio:16/9;background:#111 url("/assets/reset-explainer.webp") center/cover}
+.s2-film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.s2-film figcaption{display:flex;justify-content:space-between;gap:12px;padding:10px 12px;border-top:1px solid var(--ln);font-size:11px}
+.s2-film figcaption button{font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;border-bottom:1px solid #fff;padding:0 0 1px}
+/* buy both */
+.s2-buy{border-top:1px solid var(--ln)}
+.s2-row{display:grid;grid-template-columns:54px 1fr auto auto;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid var(--ln)}
+.s2-row img{width:54px;height:54px;object-fit:contain}
+.s2-row b{display:block;font-weight:400;color:#fff}
+.s2-row span{color:#a9a9a9;font-size:11px}
+.s2-row strong{font-family:var(--os);font-size:24px;letter-spacing:0;font-weight:700;white-space:nowrap}
+.s2-row strong small{font-family:var(--mono);font-size:10px;font-weight:400;letter-spacing:.08em}
+.s2-row button{font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;border-bottom:1px solid #fff;padding:0 0 1px;white-space:nowrap}
+.s2-row button.done{border-color:#0000;color:#b9ffd0}
+.s2-both{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px}
+.s2-both p{margin:0;color:#a9a9a9;font-size:11px}
+.s2-both p b{display:block;color:#fff;font-weight:400;font-size:12px}
+.s2-pill{display:inline-flex;align-items:center;gap:12px;font:inherit;letter-spacing:.08em;text-transform:uppercase;color:#fff;border:1px solid #fff;border-radius:999px;padding:17px 26px;white-space:nowrap;transition:background .2s,color .2s}
+.s2-pill:after{content:"";width:10px;height:10px;border-radius:50%;background:currentColor}
+.s2-pill:hover{background:#fff;color:#0a0a0a}
+
+@media(max-width:800px){
+ .s2-row{grid-template-columns:44px 1fr auto;gap:10px 12px}
+ .s2-row img{width:44px;height:44px}
+ .s2-row button{grid-column:2/4;justify-self:start}
+ .s2-both{flex-direction:column;align-items:stretch}
+ .s2-pill{justify-content:center}
+}
+
+/* white tiles with the real ingredients */
+.s2{padding:64px var(--gutter) 72px}
+.s2-tiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.s2-tiles li{background:#fff;color:#0a0a0a;aspect-ratio:1/1;display:flex;flex-direction:column;padding:16px 18px 18px;min-width:0}
+.s2-tiles i{font-family:var(--mono);font-style:normal;font-size:11px;letter-spacing:.08em;color:#777}
+.s2-tiles img{display:block;width:78%;max-height:52%;object-fit:contain;margin:auto;filter:drop-shadow(0 16px 12px #00000026)}
+.s2-tiles b{display:block;font-family:var(--os);font-weight:700;font-size:clamp(1.15rem,1.7vw,1.7rem);line-height:1;text-transform:uppercase;letter-spacing:-.005em}
+.s2-tiles span{display:block;margin-top:7px;font-family:var(--mono);font-size:10.5px;letter-spacing:.075em;text-transform:uppercase;color:#555;line-height:1.4}
+/* film with the pack leaning on it */
+.s2-media{position:relative;padding-right:22%}
+.s2-media .s2-pack{position:absolute;right:0;top:-14%;width:33%;rotate:7deg}
+/* buy as one bar */
+.s2-bar{font-family:var(--mono);font-size:12px;letter-spacing:.075em;text-transform:uppercase;line-height:1.5;display:grid;grid-template-columns:1fr 1fr auto;align-items:center;border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)}
+.s2-bar .s2-row{border-bottom:0;padding:16px 26px 16px 0}
+.s2-bar .s2-row+.s2-row{border-left:1px solid var(--ln);padding-left:26px}
+.s2-bar .s2-pill{margin-left:6px}
+
+
+
+/* ---------- round 4: centred composition, big film, big pack, no caption bar ---------- */
+.s2{text-align:center;padding:72px var(--gutter) 80px;overflow:hidden}
+.s2 h2{font-size:clamp(2rem,3.3vw,3.9rem);margin-bottom:52px}
+.s2-film{border:0}
+.s2-film figcaption{display:none}
+.s2-media{padding-right:0;margin:0 auto 60px;text-align:left}
+.s2-media .s2-pack{z-index:2;top:auto}
+.s2-tiles{max-width:1120px;margin:0 auto 36px;gap:14px;text-align:left}
+.s2-tiles li{aspect-ratio:1.45/1}
+.s2-tiles img{width:60%;max-height:50%}
+.s2-tiles b{font-size:clamp(1rem,1.45vw,1.5rem)}
+.s2-bar{max-width:1120px;margin:0 auto;text-align:left}
+/* 1: pack leaning on the right edge */
+.s2-a .s2-media{width:min(940px,78%)}
+.s2-a .s2-pack{width:31%;right:-15%;top:-7%;rotate:7deg}
+/* 2: film as wide as the tiles, pack on the lower right corner */
+.s2-b .s2-media{width:min(1120px,100%);margin-bottom:84px}
+.s2-b .s2-pack{width:25%;right:-4%;bottom:-13%;rotate:8deg}
+/* 3: pack on the left */
+.s2-c .s2-media{width:min(940px,78%)}
+.s2-c .s2-pack{width:31%;left:-15%;right:auto;top:6%;rotate:-7deg}
+
+@media(max-width:800px){
+ .s2{padding:48px 20px 52px}
+ .s2 h2{font-size:11vw;margin-bottom:34px}
+ .s2-a .s2-media,.s2-b .s2-media,.s2-c .s2-media{width:100%;margin-bottom:56px}
+ .s2-a .s2-pack,.s2-b .s2-pack{width:36%;right:-3%;top:auto;bottom:-22%;rotate:8deg}
+ .s2-c .s2-pack{width:36%;left:-3%;top:auto;bottom:-22%;rotate:-8deg}
+ .s2-tiles{grid-template-columns:1fr;gap:8px;margin-bottom:24px}
+ .s2-tiles li{aspect-ratio:auto;display:grid;grid-template-columns:34% 1fr;grid-template-rows:auto auto 1fr;column-gap:16px;align-items:center;padding:14px 16px}
+ .s2-tiles img{grid-row:1/4;grid-column:1;width:100%;max-height:none;margin:0}
+ .s2-tiles i{grid-column:2;align-self:end}
+ .s2-tiles b{grid-column:2;font-size:20px}
+ .s2-tiles span{grid-column:2;align-self:start;margin-top:5px}
+ .s2-bar{grid-template-columns:1fr;border-bottom:0}
+ .s2-bar .s2-row{padding:12px 0;border-bottom:1px solid var(--ln)}
+ .s2-bar .s2-row+.s2-row{border-left:0;padding-left:0}
+ .s2-bar .s2-pill{margin:18px 0 0;justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){.s2-pack,.s2-pack:after,.s2 .sq{animation:none}}
+
+/* ---------- on the site ---------- */
+.s2{display:block}
+/* the black header bar after the hero is hidden on the home page (kept in the page for the cart) */
+.home-film>header,.home-film>.mobile-subnav{display:none}
+/* white CTA */
+.s2-pill{background:#fff;color:#0a0a0a}
+.s2-pill:hover{background:#0000;color:#fff}
+/* product boxes turn white on hover, press, keyboard focus and once added */
+.s2-bar .s2-row{cursor:pointer;padding-left:16px;transition:background .2s,color .2s;outline:0}
+.s2-bar .s2-row+.s2-row{padding-left:26px}
+.s2-row em{font-style:normal;border-bottom:1px solid currentColor;padding:0 0 1px;white-space:nowrap}
+.s2-bar .s2-row:hover,.s2-bar .s2-row:active,.s2-bar .s2-row:focus-visible,.s2-bar .s2-row.done{background:#fff;color:#0a0a0a}
+.s2-bar .s2-row:hover b,.s2-bar .s2-row:active b,.s2-bar .s2-row:focus-visible b,.s2-bar .s2-row.done b{color:#0a0a0a}
+.s2-bar .s2-row:hover span,.s2-bar .s2-row:active span,.s2-bar .s2-row:focus-visible span,.s2-bar .s2-row.done span{color:#555}
+@media(max-width:800px){
+ .s2-bar .s2-row,.s2-bar .s2-row+.s2-row{padding:12px}
+ .s2-row em{grid-column:2/4;justify-self:start}
+}

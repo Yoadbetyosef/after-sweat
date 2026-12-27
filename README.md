@@ -42,3 +42,9 @@ Source commit: a867123904ebe7ad46c636176db9d9cafe56585c.
 - Dark hero by default; adding the class `rs-light` to <body> gives the light hero.
 - Copy, price and the cautious performance wording are unchanged from V8. The previous page is in git history (commit 8984178).
 - The cart thumbnail for the refill now uses the new pack image.
+
+## Homepage section 2 (27 Dec 2026)
+- The second home section is now `<section class="s2 s2-a">`: `s2.css`, `s2.js`, `assets/reset-explainer.mp4`, the three material cut-outs `assets/ing-*.webp` and `assets/bag-silver-thumb.webp`.
+- It replaces THE TECHNOLOGY section, which is saved in `archive/home-technology-section.html` and still lives on technology.html.
+- The black header bar after the hero is hidden on the home page by a rule at the end of `s2.css` (it stays in the page because the cart needs it).
+- The hero button and the "Get both" button are white; the two product boxes turn white on hover, press and once added. Clicking a box adds that product and opens the cart.
