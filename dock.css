@@ -1,0 +1,29 @@
+/* ===== Home: the big AFTER SWEAT name shrinks into a black menu bar that stays at the top while scrolling (look 1 of 3, chosen 27 Dec 2026). The rules marked b / c are the two other tried looks (glass pill, no bar); add class dk-b or dk-c to <body> and remove dk-a to switch. ===== */
+.dock,.dock-word{display:none}
+.dock-js .dock{display:flex}.dock-js .dock-word{display:block}
+.dock-js .hz-word{opacity:0}
+.dock-js .hz-head nav{opacity:calc(1 - var(--dkp,0))}
+.dock-word{position:fixed;left:0;top:0;z-index:26;transform-origin:0 0;font-family:"Oswald",sans-serif;font-weight:700;line-height:.82;letter-spacing:-.01em;white-space:nowrap;text-transform:uppercase;color:#fff;pointer-events:none;will-change:transform}
+.dock{--dk-size:22px;position:fixed;z-index:25;top:0;left:0;right:0;height:62px;display:flex;align-items:center;gap:clamp(17px,2.2vw,40px);padding:0 var(--gutter);font-family:var(--mono);font-size:12px;letter-spacing:.055em;text-transform:uppercase;color:#fff;pointer-events:none}
+body.docked .dock{pointer-events:auto}
+.dock nav{display:flex;gap:clamp(17px,2.2vw,40px);align-items:center;opacity:var(--dkp,0)}
+.dock nav a,.dock nav button{font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;border-bottom:1px solid currentColor;padding-bottom:2px;white-space:nowrap}
+.dk-slot{flex:none;display:block}
+/* a: black bar, name in the middle */
+.dock-js body.dk-a .dock{display:grid;grid-template-columns:1fr auto 1fr;background:rgb(10 10 10/var(--dkp,0));border-bottom:1px solid rgb(255 255 255/calc(.2*var(--dkp,0)))}
+body.dk-a .dk-r{justify-self:end}
+/* b: floating glass pill, name on the left */
+body.dk-b .dock{--dk-size:20px;top:14px;left:50%;right:auto;translate:-50% 0;width:min(760px,calc(100% - 28px));height:54px;padding:0 28px;border-radius:999px;background:rgb(18 18 18/calc(.74*var(--dkp,0)));border:1px solid rgb(255 255 255/calc(.2*var(--dkp,0)))}
+body.dk-b.dk-on .dock{-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+body.dk-b .dk-slot,body.dk-c .dk-slot{order:-1}
+body.dk-b .dk-l,body.dk-c .dk-l{margin-left:auto}
+/* c: no bar at all; the name and the links turn dark over light areas by themselves */
+body.dk-c .dock{mix-blend-mode:difference}
+body.dk-c.docked .dock-word{mix-blend-mode:difference}
+@media(max-width:800px){
+ .dock{--dk-size:18px;height:52px;padding:0 18px;font-size:10px;gap:12px}
+ .dock nav{gap:12px}
+ .dk-x{display:none}
+ body.dk-b .dock{--dk-size:17px;top:10px;height:46px;padding:0 20px;width:calc(100% - 20px)}
+}
+@media(prefers-reduced-motion:reduce){.dock-word{will-change:auto}}

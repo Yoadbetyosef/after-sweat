@@ -48,3 +48,8 @@ Source commit: a867123904ebe7ad46c636176db9d9cafe56585c.
 - It replaces THE TECHNOLOGY section, which is saved in `archive/home-technology-section.html` and still lives on technology.html.
 - The black header bar after the hero is hidden on the home page by a rule at the end of `s2.css` (it stays in the page because the cart needs it).
 - The hero button and the "Get both" button are white; the two product boxes turn white on hover, press and once added. Clicking a box adds that product and opens the cart.
+
+## Home menu that follows the scroll (27 Dec 2026)
+- `dock.css` + `dock.js`: as the page scrolls, the big AFTER SWEAT name in the hero shrinks into a black bar at the top (name in the middle, Shop / Technology left, Refills / Bag right). The bar stays for the whole page; Bag opens the cart.
+- Look 1 of three was chosen (`<body class="dk-a">`); `dk-b` (glass pill) and `dk-c` (no bar) remain in `dock.css`.
+- To remove it: delete the two tags for dock.css / dock.js in index.html; the hero then shows its name as before.
