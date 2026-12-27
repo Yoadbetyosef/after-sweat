@@ -70,3 +70,6 @@ Source commit: a867123904ebe7ad46c636176db9d9cafe56585c.
 
 ## Top line on computers (28 Dec 2026)
 - On computers the menu bar keeps the hero's exact positions (tagline left, Shop / Technology / Refills / Bag right) at every scroll position; the big name shrinks into the middle of it and the black background fades in. The rule block is at the end of `dock.css`; removing it restores the earlier bar (name in the middle, two links each side).
+
+## Home bag section (27 Dec 2026)
+- `<section class="b4 b4-a">` with `b4.css`, `b4.js` and `assets/bag-{silver,midnight,rose}-{front,back,inside}.webp`: the bag on a white screen, changing view by itself, colour buttons, $69 / 3 for $150, and a button that adds the chosen colour to the cart. To remove it, delete the section and the two tags for b4.css / b4.js.

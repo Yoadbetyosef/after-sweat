@@ -1,0 +1,60 @@
+/* ===== Home, bag section (layout 1 of 3, chosen 27 Dec 2026): one bag on a white screen, turning through front / back / inside by itself, in three colours, with the colour name very large behind it. Rules marked b / c are the two other tried layouts. A rendered film of the bag turning is planned to take the place of the changing photos. ===== */
+.b4{--os:"Oswald",var(--display);display:block;position:relative;overflow:hidden;background:#fff;color:#0a0a0a;padding:72px var(--gutter) 64px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;line-height:1.5}
+.b4-media{position:relative;aspect-ratio:1/1}
+.b4-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .55s ease;filter:drop-shadow(0 26px 22px #0000001f)}
+.b4-media img.on{opacity:1}
+.b4-views{display:flex;gap:22px;justify-content:center;color:#9a9a9a}
+.b4-views span{padding-bottom:3px;border-bottom:1px solid #0000;transition:color .25s,border-color .25s}
+.b4-views span.on{color:#0a0a0a;border-color:#0a0a0a}
+.b4-sw{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.b4-sw button{display:inline-flex;align-items:center;gap:9px;font:inherit;letter-spacing:inherit;text-transform:inherit;color:#0a0a0a;border:1px solid #0a0a0a24;border-radius:999px;padding:9px 16px 9px 10px;transition:border-color .2s,background .2s,color .2s}
+.b4-sw button.on{background:#0a0a0a;color:#fff;border-color:#0a0a0a}
+.b4-sw i{width:16px;height:16px;border-radius:50%;border:1px solid #0000002e}
+.sw-silver{background:linear-gradient(135deg,#f4f4f6,#b9c4dc 45%,#d8c6e6 70%,#eef1f4)}
+.sw-midnight{background:linear-gradient(135deg,#2b2f45,#0d0f1a 55%,#3a4f6b)}
+.sw-rose{background:linear-gradient(135deg,#f6cdd6,#e39aab 55%,#f3d7c9)}
+.b4-buy{display:flex;align-items:center;justify-content:space-between;gap:24px;border-top:1px solid #0a0a0a24;padding-top:18px}
+.b4-buy p{margin:0}.b4-buy b{display:block;font-weight:400}.b4-buy span{color:#6a6a6a;font-size:11px}
+.b4-pill{display:inline-flex;align-items:center;gap:12px;font:inherit;letter-spacing:.08em;text-transform:uppercase;background:#0a0a0a;color:#fff;border:1px solid #0a0a0a;border-radius:999px;padding:17px 28px;white-space:nowrap;transition:background .2s,color .2s}
+.b4-pill:after{content:"";width:10px;height:10px;border-radius:50%;background:currentColor}
+.b4-pill:hover{background:#0000;color:#0a0a0a}
+/* a */
+.b4-a{text-align:center}
+.b4-name{position:absolute;left:0;right:0;top:9%;margin:0;font-family:var(--os);font-weight:700;font-size:17vw;line-height:.82;letter-spacing:-.01em;white-space:nowrap;color:#efefef;pointer-events:none}
+.b4-a .b4-media{position:relative;width:min(560px,82vw);margin:0 auto 6px}
+.b4-a .b4-views{margin-bottom:22px}
+.b4-a .b4-sw{margin-bottom:34px}
+.b4-a .b4-buy{max-width:760px;margin:0 auto;text-align:left}
+/* b */
+.b4-row{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,3vw,48px);max-width:1240px;margin:0 auto 10px}
+.b4-card{display:block;font:inherit;letter-spacing:inherit;text-transform:inherit;color:#6a6a6a;text-align:center;padding:0 0 16px;border-bottom:1px solid #0000;transition:color .2s,border-color .2s}
+.b4-card.on{color:#0a0a0a;border-color:#0a0a0a}
+.b4-card .b4-media{transition:transform .35s ease}
+.b4-card:hover .b4-media,.b4-card.on .b4-media{transform:translateY(-8px)}
+.b4-b .b4-views{margin:22px 0 30px}
+.b4-b .b4-buy{max-width:760px;margin:0 auto}
+/* c */
+.b4-c{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,96px);align-items:center}
+.b4-c .b4-media{width:min(620px,100%);justify-self:center}
+.b4-eye{margin:0 0 16px;color:#6a6a6a}
+.b4 h2{margin:0 0 34px;font-family:var(--os);font-weight:700;letter-spacing:-.012em;line-height:.9;font-size:clamp(2.4rem,4.4vw,5.2rem)}
+.b4 h2 i{font-family:"Mrs Saint Delafield",cursive;font-style:normal;font-weight:400;text-transform:none;font-size:1.9em;line-height:.4;letter-spacing:0;margin-left:.08em;position:relative;top:.1em}
+.b4-spec{list-style:none;margin:0 0 30px;padding:0}
+.b4-spec li{display:flex;gap:16px;align-items:baseline;padding:11px 0;border-bottom:1px solid #0a0a0a24;color:#3a3a3a}
+.b4-spec li:first-child{border-top:1px solid #0a0a0a24}
+.b4-spec i{font-style:normal;font-size:10px;opacity:.6}
+.b4-c .b4-views,.b4-c .b4-sw{justify-content:flex-start}
+.b4-c .b4-views{margin-bottom:20px}
+.b4-c .b4-sw{margin-bottom:30px}
+@media(max-width:800px){
+ .b4{padding:52px 20px 48px;font-size:11px}
+ .b4-name{top:54px;font-size:19vw}
+ .b4-a .b4-media{width:100%}
+ .b4-buy{flex-direction:column;align-items:stretch;gap:16px}
+ .b4-pill{justify-content:center}
+ .b4-sw button{padding:8px 12px 8px 8px}
+ .b4-row{gap:6px}
+ .b4-card{font-size:9.5px}
+ .b4-c{grid-template-columns:1fr;gap:10px}
+ .b4 h2{font-size:12vw;margin-bottom:24px}
+}
