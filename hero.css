@@ -1,0 +1,49 @@
+/* ===== Home hero (approved 27 Dec): full-screen film, giant AFTER SWEAT wordmark in Oswald. Loaded after style.css; the previous hero rules in style.css are left untouched so it can be restored. ===== */
+@font-face{font-family:"Big Shoulders Display";src:url("assets/BigShouldersDisplay_900.woff2") format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:"Oswald";src:url("assets/Oswald_700.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Mrs Saint Delafield";src:url("assets/MrsSaintDelafield_400.woff2") format("woff2");font-weight:400;font-display:swap}
+body{--wm-font:"Oswald",sans-serif;--wm-weight:700;--wm-ls:-.01em;--wm-lh:.82}
+.hz{position:relative;height:100vh;min-height:600px;background:#0a0a0a;color:#fff;overflow:hidden;isolation:isolate}
+.hz-film{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;background:#0a0a0a}
+body.bw .hz-film{filter:grayscale(1) contrast(1.08)}
+/* shade over the film removed on request (27 Dec). To restore: background:linear-gradient(180deg,#0009 0%,#0002 30%,#0002 58%,#000c 100%) */
+.hz-shade{position:absolute;inset:0;z-index:1;background:none}
+.hz-head{position:absolute;top:0;left:0;right:0;z-index:4;display:flex;justify-content:space-between;align-items:flex-end;padding:30px var(--gutter) 0;font-family:var(--mono);font-size:12px;letter-spacing:.055em;text-transform:uppercase;line-height:1.5}
+.hz-head nav{display:flex;gap:clamp(17px,2.2vw,40px);align-items:center}
+.hz-head nav a{border-bottom:1px solid #fff;padding-bottom:2px}
+.hz-head .sq{display:inline-block;width:7px;height:7px;background:#fff;margin-left:8px}
+/* the small square breathes, on desktop and phone */
+.hz-head .sq{animation:hz-breathe 2.4s ease-in-out infinite;transform-origin:center}
+@keyframes hz-breathe{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.45);opacity:.35}}
+@media(prefers-reduced-motion:reduce){.hz-head .sq{animation:none}}
+.hz-word{position:absolute;z-index:2;left:var(--gutter);right:var(--gutter);top:92px;font-family:var(--wm-font);font-weight:var(--wm-weight);font-size:17vw;line-height:var(--wm-lh);letter-spacing:var(--wm-ls);white-space:nowrap;color:#fff;text-transform:uppercase;margin:0}
+.hz-foot{position:absolute;z-index:3;left:50%;bottom:26px;transform:translateX(-50%);width:min(820px,calc(100vw - 2*var(--gutter) - 90px));text-align:center}
+.hz-slogan{margin:0 0 14px;font-family:"Big Shoulders Display",sans-serif;font-weight:900;font-size:clamp(2rem,3.3vw,3.6rem);line-height:1;letter-spacing:-.01em;text-transform:uppercase;white-space:nowrap}
+.hz-slogan i{font-family:"Mrs Saint Delafield",cursive;font-style:normal;font-weight:400;text-transform:none;font-size:2.05em;line-height:.5;letter-spacing:0;margin-left:.06em;position:relative;top:.08em}
+.hz-row{border-top:1px solid #fff;display:flex;align-items:stretch;justify-content:space-between;gap:28px;text-align:left}
+.hz-row p{margin:0;padding:22px 0 10px;font-family:var(--mono);font-size:clamp(11px,1.02vw,15px);letter-spacing:.09em;line-height:1.55;text-transform:uppercase;display:flex;gap:22px;align-items:center}
+.hz-row p:before{content:"";flex:none;width:30px;height:30px;background:#fff;clip-path:polygon(0 100%,38% 0,100% 0,62% 100%)}
+.hz-cta{flex:none;border-left:1px solid #fff;padding:14px 0 6px 30px;display:flex;align-items:center}
+.hz-cta a{display:inline-flex;align-items:center;gap:12px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;border:1px solid #fff;border-radius:999px;padding:17px 28px;transition:background .2s,color .2s;white-space:nowrap}
+.hz-cta a:after{content:"";width:10px;height:10px;border-radius:50%;background:currentColor}
+.hz-cta a:hover{background:#fff;color:#0a0a0a}
+.hz-plus{position:absolute;z-index:3;bottom:64px;font-family:var(--mono);font-size:22px;line-height:1}
+.hz-plus.l{left:var(--gutter)}.hz-plus.r{right:var(--gutter)}
+@media(max-width:800px){
+ .hz{min-height:560px}
+ .hz-head{padding:18px 18px 0;font-size:10px;align-items:flex-start}.hz-head nav{gap:12px}
+ /* phone wordmark: one line across (approved 27 Dec). Earlier two-line version: white-space:normal + span{display:block;width:max-content} */
+ .hz-word{left:16px;right:16px;top:74px;white-space:nowrap;font-size:17vw}
+ .hz-word span{display:inline}
+ .hz-foot{width:calc(100vw - 32px);bottom:22px}
+ .hz-slogan{font-size:6.4vw;margin-bottom:12px}
+ .hz-row{flex-direction:column;gap:0}
+ .hz-row p{padding:16px 0 14px;font-size:11px;gap:14px}
+ .hz-row p:before{width:22px;height:22px}
+ .hz-cta{border-left:0;padding:0}
+ .hz-cta a{width:100%;justify-content:center;padding:15px 20px}
+ .hz-plus{display:none}
+}
+/* the site header follows the hero and sticks to the top once the hero has scrolled away */
+.home-film>header{position:sticky;top:0}
+@media(max-width:800px){.home-film .mobile-subnav{display:none}}

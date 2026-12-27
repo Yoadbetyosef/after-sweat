@@ -1,0 +1,38 @@
+# AFTER SWEAT — V8 storefront source
+
+This is the exact static web source of the deployed V8 design, with all local product imagery, campaign photography, four MP4 films, fonts, CSS and JavaScript.
+
+## Local preview
+1. Extract this archive into a new folder.
+2. Open that folder as the project in Claude Code.
+3. In its terminal, run `python3 -m http.server 8000` (or `python -m http.server 8000` on Windows).
+4. Open http://localhost:8000/ in your browser.
+
+Use an HTTP server rather than double-clicking the HTML files: the original code uses root-relative asset paths and navigation. No dependency installation or build step is required.
+
+## Files
+- index.html — homepage; original approved static hero, silver bag in three views, editorial films and odor technology story.
+- product.html — product selection, three colors, gallery, bundle and monthly refill option.
+- technology.html — odor absorber technology and material story.
+- refills.html — monthly refill plan.
+- checkout.html — demo order review.
+- style.css — entire responsive visual design system.
+- app.js — product selectors, persistent local cart and pricing logic.
+- films.js — lazy-loading and video controls.
+- assets/ — all visual assets used by this version.
+
+## Key requirements to preserve
+- Do not change the approved product silhouette, front branding, finishes, black drawstring or metal tips, or the original homepage hero, unless the owner requests it.
+- Homepage: fashion-led, no bundle promotion or color selection; technology overview shows the three views of the same silver bag.
+- Product: $69 per bag, any three bags for $150, optional monthly odor absorber plan $18 per patch per month.
+- Odor absorber: proposed activated carbon, zeolite and cyclodextrin blend. Avoid unvalidated claims of complete odor elimination, waterproofing, antimicrobial performance or guaranteed monthly duration.
+- The cart is a working browser-local preview, not a payment backend. Checkout, subscriptions, shipping and taxes must be connected and tested before real transactions.
+- Deploy the extracted directory as a static website at its domain root.
+
+Source commit: a867123904ebe7ad46c636176db9d9cafe56585c.
+
+## Homepage hero (27 Dec 2026)
+- index.html now opens with a full-screen film hero: `hero.css`, `hero.js`, `assets/hero-film.mp4` (desktop) and `assets/hero-film-9x16.mp4` (phones).
+- The brand name is set in Oswald across the full width; `hero.js` fits it to the width and picks the film cut.
+- The site header follows the hero and sticks to the top once the hero has scrolled away.
+- The previous V8 hero markup is kept, commented out, inside index.html, and its CSS is untouched in style.css, so it can be restored.
