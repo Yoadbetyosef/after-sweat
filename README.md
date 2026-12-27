@@ -57,3 +57,7 @@ Source commit: a867123904ebe7ad46c636176db9d9cafe56585c.
 ## Home ending (27 Dec 2026)
 - `<footer class="ft">` with `ft.css`, `ft.js` and `assets/ft-girl-photo.webp`: light ending with the model in the AFTER SWEAT cap as background and the name written across her; the page slides up and uncovers it (the footer is sticky at the bottom, the page has a higher z-index).
 - The previous footer is saved in `archive/home-footer.html`. The other pages still use the old footer.
+
+## Home section 3 on phones (27 Dec 2026)
+- `<section class="s3">` with `s3.css`, `s3.js`, `assets/s3-girl.webp`: on phones only, it replaces the NOT YOUR DIRTY SECRET films section — her photo on its wall colour, and the list of what the bag does shown one line at a time, large, with a button that stays in place.
+- On computers the previous section (`.campaign-spread`) still shows; nothing was removed from the page.

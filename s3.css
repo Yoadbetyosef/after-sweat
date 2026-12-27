@@ -1,0 +1,20 @@
+/* ===== Home, section 3 on phones (approved 27 Dec 2026, phone layout 4): her photo on its own wall colour, and what the bag does shown one line at a time, large. On computers the previous section (.campaign-spread) still shows until its new design is chosen. ===== */
+.s3{display:none}
+@media(max-width:800px){
+ .home-film .campaign-spread{display:none}
+ .s3{--os:"Oswald",var(--display);display:flex;flex-direction:column;gap:24px;background:#f0f0f0;color:#0a0a0a;padding:48px 20px 48px;overflow:hidden}
+ .s3-eye{margin:0 0 -12px;font-family:var(--mono);font-size:12px;letter-spacing:.075em;text-transform:uppercase;color:#6a6a6a}
+ .s3 h2{margin:0;font-family:var(--os);font-weight:700;text-transform:uppercase;letter-spacing:-.012em;line-height:.9;font-size:10vw}
+ .s3 h2 i{font-family:"Mrs Saint Delafield",cursive;font-style:normal;font-weight:400;text-transform:none;font-size:1.9em;line-height:.4;letter-spacing:0;margin-left:.08em;position:relative;top:.1em}
+ /* only the left and right edges of the photo melt into the wall colour; nothing is faded over her */
+ .s3-her{display:block;width:100%;height:auto;margin:-6px 0 0;-webkit-mask-image:linear-gradient(90deg,#0000,#000 10%,#000 86%,#0000);mask-image:linear-gradient(90deg,#0000,#000 10%,#000 86%,#0000)}
+ .s3-one{margin-top:-10px}
+ .s3-count{display:block;margin-bottom:10px;font-family:var(--mono);font-size:11px;letter-spacing:.075em;color:#6a6a6a}
+ /* fixed height, so the button under it never moves; s3.js makes a long line smaller until it fits */
+ .s3-fit{height:35vw;overflow:hidden}
+ .s3-big{margin:0;font-family:var(--os);font-weight:700;text-transform:uppercase;letter-spacing:-.012em;line-height:.92;font-size:12.5vw}
+ /* the full list stays in the page for screen readers */
+ .s3-list{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;list-style:none}
+ .s3-pill{display:flex;align-items:center;justify-content:center;gap:12px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;background:#0a0a0a;color:#fff;border:1px solid #0a0a0a;border-radius:999px;padding:17px 28px;white-space:nowrap}
+ .s3-pill:after{content:"";width:10px;height:10px;border-radius:50%;background:currentColor}
+}
