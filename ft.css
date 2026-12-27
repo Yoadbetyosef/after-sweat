@@ -1,0 +1,16 @@
+/* ===== Home ending (look 1 of 3, chosen 27 Dec 2026): the page slides up and uncovers it. The model is the background and the name is written across her. ===== */
+/* the page rides over the ending, which waits underneath at the bottom of the screen */
+.home-film{position:relative;z-index:1;background:#f7f7f5}
+.ft{position:sticky;bottom:0;z-index:0;height:clamp(380px,40vw,580px);overflow:hidden;padding:0;border:0;background:#ebeaec;color:#0a0a0a}
+.ft-bg{position:absolute;max-width:none;width:auto;height:128%;left:50%;top:-9%;transform:translateX(-50%);-webkit-mask-image:linear-gradient(90deg,#0000,#000 26%,#000 74%,#0000);mask-image:linear-gradient(90deg,#0000,#000 26%,#000 74%,#0000)}
+.ft-word{position:absolute;left:var(--gutter);right:var(--gutter);top:40%;margin:0;font-family:"Oswald",sans-serif;font-weight:700;line-height:.82;letter-spacing:-.01em;white-space:nowrap;text-transform:uppercase;font-size:17vw}
+.ft-bottom{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin:0;padding:16px var(--gutter) 18px;border-top:1px solid currentColor;background:#ebeaec;color:#0a0a0a;font-family:var(--mono);font-size:11px;letter-spacing:.055em;text-transform:uppercase;line-height:1.5}
+.ft-links{display:flex;gap:22px;flex-wrap:wrap}
+.ft-links a{border-bottom:1px solid currentColor;padding-bottom:2px}
+@media(max-width:800px){
+ .ft{height:470px}
+ .ft-word{left:16px;right:16px;top:50%}
+ .ft-bg{height:100%;top:-8%}
+ .ft-bottom{padding:14px 16px 16px;font-size:10px;gap:8px 14px}
+ .ft-links{gap:12px}
+}

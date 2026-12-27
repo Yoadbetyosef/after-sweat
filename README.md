@@ -53,3 +53,7 @@ Source commit: a867123904ebe7ad46c636176db9d9cafe56585c.
 - `dock.css` + `dock.js`: as the page scrolls, the big AFTER SWEAT name in the hero shrinks into a black bar at the top (name in the middle, Shop / Technology left, Refills / Bag right). The bar stays for the whole page; Bag opens the cart.
 - Look 1 of three was chosen (`<body class="dk-a">`); `dk-b` (glass pill) and `dk-c` (no bar) remain in `dock.css`.
 - To remove it: delete the two tags for dock.css / dock.js in index.html; the hero then shows its name as before.
+
+## Home ending (27 Dec 2026)
+- `<footer class="ft">` with `ft.css`, `ft.js` and `assets/ft-girl-photo.webp`: light ending with the model in the AFTER SWEAT cap as background and the name written across her; the page slides up and uncovers it (the footer is sticky at the bottom, the page has a higher z-index).
+- The previous footer is saved in `archive/home-footer.html`. The other pages still use the old footer.
