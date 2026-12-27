@@ -60,4 +60,4 @@ Source commit: a867123904ebe7ad46c636176db9d9cafe56585c.
 
 ## Home section 3 on phones (27 Dec 2026)
 - `<section class="s3">` with `s3.css`, `s3.js`, `assets/s3-girl.webp`: on phones only, it replaces the NOT YOUR DIRTY SECRET films section — her photo on its wall colour, and the list of what the bag does shown one line at a time, large, with a button that stays in place.
-- On computers the previous section (`.campaign-spread`) still shows; nothing was removed from the page.
+- On computers: `<section class="d3 d3-b">` with `d3.css`, `d3.js` — her photo whole on the left and the same lines shown one at a time, very large. The previous films section is saved in `archive/home-campaign-section.html`.
