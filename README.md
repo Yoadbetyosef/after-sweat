@@ -36,3 +36,9 @@ Source commit: a867123904ebe7ad46c636176db9d9cafe56585c.
 - The brand name is set in Oswald across the full width; `hero.js` fits it to the width and picks the film cut.
 - The site header follows the hero and sticks to the top once the hero has scrolled away.
 - The previous V8 hero markup is kept, commented out, inside index.html, and its CSS is untouched in style.css, so it can be restored.
+
+## RESET. patch page (27 Dec 2026)
+- refills.html is now the RESET. odor control patch page: `reset.css`, `reset.js`, `assets/reset-pouch.webp` (pack cut out of its background), `assets/reset-product.webp` (original product photo) and `assets/reset-inside.webp`.
+- Dark hero by default; adding the class `rs-light` to <body> gives the light hero.
+- Copy, price and the cautious performance wording are unchanged from V8. The previous page is in git history (commit 8984178).
+- The cart thumbnail for the refill now uses the new pack image.
