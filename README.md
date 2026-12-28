@@ -86,3 +86,8 @@ The film in the `.rs-plan-film` block of `refills.html` is now `assets/film-rese
 ## Product page: "Not a perfume." section removed
 
 The `odor-intro` section (sachet photo, "NOT A PERFUME.", "Explore the technology") was taken off `product.html`. Its markup is saved in `archive/product-not-a-perfume-section.html`; its styles (`.odor-intro`, `.odor-photo`, `.odor-copy`) are still in `style.css` and the photo is still in `assets/odor-sachet.webp`. To bring it back, paste the saved markup into `product.html` just before `<section class="odor-story">` (right after the benefit band).
+
+
+## Product page: benefit band and "The workout. Not the smell." removed
+
+The `benefit-band` row (Separate / Capture / Carry) and the `odor-story` section (In the car / In your gym bag / Inside AFTER SWEAT) were taken off `product.html`. Their markup is saved together in `archive/product-benefit-band-and-workout-section.html`; the styles are still in `style.css`. To bring either back, paste its markup into `product.html` just before `<section class="refill-offer">` (band first, then the section).
