@@ -1,4 +1,4 @@
-/* Scroll effects for the home page (see fx.css). Reads the mode from body[data-s2]: a stack, b curtain, c motion, d stack + motion. */
+/* Scroll effects for the home page (see fx.css). Reads the mode from body[data-s2]: a stack, b curtain, c motion, d stack + motion, h stack for the opening section only. */
 (() => {
   const body = document.body, main = document.querySelector('main'); if (!main) return;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -17,6 +17,8 @@
       const h = s.offsetHeight;
       // a section keeps rising a third of a screen past its end before it stops, so what sits at its bottom (the buy bar) is not covered straight away
       if (mode === 'a' || mode === 'd') { s.style.position = 'sticky'; s.style.top = Math.min(0, vh - h - Math.round(vh * .32)) + 'px'; s.style.zIndex = String(i + 1); }
+      // h: only the opening section is climbed over; the rest scroll normally
+      if (mode === 'h') { if (i === 0) { s.style.position = 'sticky'; s.style.top = Math.min(0, vh - h - Math.round(vh * .32)) + 'px'; s.style.zIndex = '1'; } else { if (getComputedStyle(s).position === 'static') s.style.position = 'relative'; s.style.zIndex = '2'; } }
       if (mode === 'b') { s.style.position = 'sticky'; s.style.bottom = Math.min(0, vh - h) + 'px'; s.style.zIndex = String(secs.length - i); }
     });
   }
@@ -27,14 +29,15 @@
   function onScroll() {
     if (ticking) return; ticking = true;
     requestAnimationFrame(() => {
-      ticking = false; if (reduce || !(mode === 'a' || mode === 'd')) return;
+      ticking = false; if (reduce || !(mode === 'a' || mode === 'd' || mode === 'h')) return;
       const vh = innerHeight;
-      secs.forEach((s, i) => { const n = secs[i + 1]; if (!n) return; const p = Math.max(0, Math.min(1, 1 - n.getBoundingClientRect().top / vh)); s.style.transform = p > 0 ? 'scale(' + (1 - .06 * p).toFixed(4) + ')' : ''; s.style.filter = p > 0 ? 'brightness(' + (1 - .45 * p).toFixed(3) + ')' : ''; });
+      secs.forEach((s, i) => { const n = secs[i + 1]; if (!n || (mode === 'h' && i > 0)) return; const p = Math.max(0, Math.min(1, 1 - n.getBoundingClientRect().top / vh)); s.style.transform = p > 0 ? 'scale(' + (1 - .06 * p).toFixed(4) + ')' : ''; s.style.filter = p > 0 ? 'brightness(' + (1 - .45 * p).toFixed(3) + ')' : ''; });
     });
   }
   function apply() {
     clear(); mode = body.dataset.s2 || body.dataset.fx || 'a'; secs = visible();
     if (mode === 'a' || mode === 'd' || mode === 'b') { secs.forEach(s => s.classList.add('fx-sec')); body.classList.add(mode === 'b' ? 'fx-curtain' : 'fx-stack'); }
+    if (mode === 'h') { secs.slice(0, 2).forEach(s => s.classList.add('fx-sec')); body.classList.add('fx-stack'); }
     layout(); if ((mode === 'c' || mode === 'd') && !reduce) motion(); onScroll();
     if (window.__dockMeasure) window.__dockMeasure();
   }
