@@ -91,3 +91,10 @@ The `odor-intro` section (sachet photo, "NOT A PERFUME.", "Explore the technolog
 ## Product page: benefit band and "The workout. Not the smell." removed
 
 The `benefit-band` row (Separate / Capture / Carry) and the `odor-story` section (In the car / In your gym bag / Inside AFTER SWEAT) were taken off `product.html`. Their markup is saved together in `archive/product-benefit-band-and-workout-section.html`; the styles are still in `style.css`. To bring either back, paste its markup into `product.html` just before `<section class="refill-offer">` (band first, then the section).
+
+
+## Every page ends like the home page; product page closes with the "Not your dirty secret" section (28 Dec 2026)
+
+- `product.html`, `technology.html`, `refills.html` and `checkout.html` now end with the same `<footer class="ft">` as the home page (cap photo, name across her, uncovered from underneath). Each of those pages loads `/ft.css` and `/ft.js`, and its `<main>` has the class `ft-over`. The previous dark footer is saved in `archive/pages-footer.html`; to go back, put it in place of `<footer class="ft">…</footer>` and remove `ft-over`.
+- On `product.html` the closing block "DIRTY NEVER LOOKED THIS GOOD." was replaced by the home page's section 3 (`.s3` on phones, `.d3.d3-b` on computers; `/s3.css`, `/d3.css`, `/s3.js`, `/d3.js`). Its button there reads "Choose your color" and goes to `#design`, as the old block's button did. The old block is saved in `archive/product-end-cta.html`.
+- On `refills.html` the fixed buy bar slides away when the ending is uncovered (`.rs-bar.end`, set in `reset.js`).

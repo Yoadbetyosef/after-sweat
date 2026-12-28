@@ -134,3 +134,6 @@ body.rs-light .rs-added{color:#0b7a3b}
  .rs-bar .button{padding:12px 14px;font-size:10px}
 }
 @media(prefers-reduced-motion:reduce){.rs-bob,.rs-ticker div{animation:none}.rs-tilt{transition:none}}
+
+/* the buy bar leaves when the page ending is uncovered */
+.rs-bar.on.end{transform:translateY(110%)}

@@ -45,6 +45,9 @@
   // buy bar
   const bar = document.querySelector('.rs-bar');
   if (bar) new IntersectionObserver(es => bar.classList.toggle('on', !es[0].isIntersecting), { threshold: 0 }).observe(document.querySelector('.rs-buy'));
+  // the bar leaves when the page ending is uncovered
+  const mainEl = document.querySelector('main');
+  if (bar && mainEl) { const end = () => bar.classList.toggle('end', mainEl.getBoundingClientRect().bottom < innerHeight - 4); addEventListener('scroll', end, { passive: true }); addEventListener('resize', end); end(); }
   // plan film
   const v = document.querySelector('.rs-plan-film video');
   if (v) new IntersectionObserver(es => { if (es[0].isIntersecting) { v.muted = true; const p = v.play(); if (p && p.catch) p.catch(() => {}); } else v.pause(); }, { threshold: .25 }).observe(v);

@@ -14,3 +14,9 @@
  .ft-bottom{padding:14px 16px 16px;font-size:10px;gap:8px 14px}
  .ft-links{gap:12px}
 }
+
+/* ===== The same ending on every other page (28 Dec 2026): add class "ft-over" to the page's <main>, and it rides over the ending the way the home page does. The fonts are repeated here because those pages do not load hero.css. ===== */
+@font-face{font-family:"Oswald";src:url("assets/Oswald_700.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Mrs Saint Delafield";src:url("assets/MrsSaintDelafield_400.woff2") format("woff2");font-weight:400;font-display:swap}
+.ft-over{position:relative;z-index:1}
+:where(.ft-over){background:#f7f7f5}
