@@ -81,3 +81,8 @@ Source commit: a867123904ebe7ad46c636176db9d9cafe56585c.
 ## Patch page: film beside "One patch. Every month."
 
 The film in the `.rs-plan-film` block of `refills.html` is now `assets/film-reset-application.mp4` (poster `film-reset-application.webp`). To go back, point the `<video>` in `refills.html` and the background in `reset.css` (`.rs-plan-film`) at `assets/film-patch.mp4` / `film-patch.webp` again; those files are still in `assets/`. The same swap was made in the `.refill-offer` block of `product.html` (`data-src` and `poster` on the `<video>`); point them back the same way.
+
+
+## Product page: "Not a perfume." section removed
+
+The `odor-intro` section (sachet photo, "NOT A PERFUME.", "Explore the technology") was taken off `product.html`. Its markup is saved in `archive/product-not-a-perfume-section.html`; its styles (`.odor-intro`, `.odor-photo`, `.odor-copy`) are still in `style.css` and the photo is still in `assets/odor-sachet.webp`. To bring it back, paste the saved markup into `product.html` just before `<section class="odor-story">` (right after the benefit band).
