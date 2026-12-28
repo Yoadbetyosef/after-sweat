@@ -73,3 +73,6 @@ Source commit: a867123904ebe7ad46c636176db9d9cafe56585c.
 
 ## Home bag section (27 Dec 2026)
 - `<section class="b4 b4-a">` with `b4.css`, `b4.js` and `assets/bag-{silver,midnight,rose}-{front,back,inside}.webp`: the bag on a white screen, changing view by itself, colour buttons, $69 / 3 for $150, and a button that adds the chosen colour to the cart. To remove it, delete the section and the two tags for b4.css / b4.js.
+
+## Home scroll effects (27 Dec 2026)
+- `fx.css` + `fx.js`, mode chosen with `data-fx` on `<body>`: `d` (live) = sections climb over each other and their content animates in; `a` = climbing only; `b` = each section waits underneath; `c` = animations only. Removing the two tags for fx.css / fx.js gives the plain scroll back.
