@@ -76,3 +76,8 @@ Source commit: a867123904ebe7ad46c636176db9d9cafe56585c.
 
 ## Home scroll effects (27 Dec 2026)
 - `fx.css` + `fx.js`, mode chosen with `data-fx` on `<body>`: `h` (live) = only the opening section is climbed over by the next one, the rest scroll normally, and the ending is uncovered from underneath as before; `a` = every section climbs over the previous one (tried live, then dropped); `d` = climbing plus content animating in (tried live, then dropped); `b` = each section waits underneath; `c` = animations only. Removing the two tags for fx.css / fx.js gives the plain scroll back.
+
+
+## Patch page: film beside "One patch. Every month."
+
+The film in the `.rs-plan-film` block of `refills.html` is now `assets/film-reset-application.mp4` (poster `film-reset-application.webp`). To go back, point the `<video>` in `refills.html` and the background in `reset.css` (`.rs-plan-film`) at `assets/film-patch.mp4` / `film-patch.webp` again; those files are still in `assets/` and still used on `product.html`.

@@ -82,7 +82,7 @@ body.rs-light .rs-added{color:#0b7a3b}
 
 /* --- the plan --- */
 .rs-plan{display:grid;grid-template-columns:1.1fr 1fr;background:#0a0a0a;align-items:center}
-.rs-plan-film{position:relative;aspect-ratio:16/9;background:#111 url("assets/film-patch.webp") center/cover}
+.rs-plan-film{position:relative;aspect-ratio:16/9;background:#111 url("assets/film-reset-application.webp") center/cover}
 .rs-plan-film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .rs-plan-copy{padding:var(--section) var(--gutter)}
 .rs-plan-copy h2{font-size:clamp(3rem,5.6vw,6.8rem);line-height:.88;margin:16px 0 20px}
