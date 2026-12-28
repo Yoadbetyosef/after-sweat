@@ -98,3 +98,8 @@ The `benefit-band` row (Separate / Capture / Carry) and the `odor-story` section
 - `product.html`, `technology.html`, `refills.html` and `checkout.html` now end with the same `<footer class="ft">` as the home page (cap photo, name across her, uncovered from underneath). Each of those pages loads `/ft.css` and `/ft.js`, and its `<main>` has the class `ft-over`. The previous dark footer is saved in `archive/pages-footer.html`; to go back, put it in place of `<footer class="ft">…</footer>` and remove `ft-over`.
 - On `product.html` the closing block "DIRTY NEVER LOOKED THIS GOOD." was replaced by the home page's section 3 (`.s3` on phones, `.d3.d3-b` on computers; `/s3.css`, `/d3.css`, `/s3.js`, `/d3.js`). Its button there reads "Choose your color" and goes to `#design`, as the old block's button did. The old block is saved in `archive/product-end-cta.html`.
 - On `refills.html` the fixed buy bar slides away when the ending is uncovered (`.rs-bar.end`, set in `reset.js`).
+
+
+## Technology page rebuilt (28 Dec 2026)
+
+`technology.html` was rebuilt with the current photos and films, under the technology name TRI-CAPTURE MATRIX. Look 1 of 3 ("lab", dark) was chosen; it is switched on by `data-s2="a"` on `<body>`. Styles are in `tech.css`, the script in `tech.js`. The two looks not chosen are still in `tech.css` (`data-s2="b"` paper, `data-s2="c"` pinned pack); their names were ODORLOCK C3 and RESET CORE 3. The previous page is saved whole in `archive/technology-v1.html`; to go back, copy it over `technology.html`.
