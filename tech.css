@@ -57,6 +57,8 @@ body[data-s2="c"] .tk-intro{align-self:center;padding-top:1vw}
 body[data-s2="c"] .tk-tags{align-self:end}
 body[data-s2="c"] .tk-name{margin-top:0}
 
+/* a on narrower computers: the figures drop under the intro so the pack never sits on them */
+@media(min-width:801px) and (max-width:1380px){body[data-s2="a"] .tk-hero,body:not([data-s2]) .tk-hero{grid-template-columns:auto 1fr;grid-template-areas:"crumb crumb" "name name" "intro ." "tags ."}body[data-s2="a"] .tk-name,body:not([data-s2]) .tk-name{padding-bottom:3vw}}
 /* ---------- 01 the problem ---------- */
 .tk-why{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px clamp(30px,6vw,110px);align-items:end}
 .tk-why .tk-eye{grid-column:1/-1}
